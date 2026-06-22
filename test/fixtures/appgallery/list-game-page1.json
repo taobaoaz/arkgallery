@@ -1,0 +1,21 @@
+{
+  "layoutData": [
+    {
+      "dataList": [
+        {
+          "list": [
+            {
+              "appid": "C20001",
+              "name": "王者荣耀",
+              "package": "com.tencent.tmgp.sgame",
+              "icon": "https://appimg-drcn.dbankcdn.com/application/img114048/icon/sgame.png",
+              "developerName": "腾讯",
+              "kindName": "游戏"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "totalPages": 5
+}

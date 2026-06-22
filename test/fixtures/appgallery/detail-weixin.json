@@ -1,0 +1,23 @@
+{
+  "layoutData": [
+    {
+      "dataList": [
+        {
+          "list": [
+            {
+              "appid": "C10001",
+              "name": "微信",
+              "package": "com.tencent.mm",
+              "icon": "https://appimg-drcn.dbankcdn.com/application/img114048/icon/weixin.png",
+              "developerName": "腾讯",
+              "kindName": "社交",
+              "tagName": "社交",
+              "intro": "微信是一款手机聊天软件",
+              "detailId": "app|C10001"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
