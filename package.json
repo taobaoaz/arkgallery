@@ -3,7 +3,7 @@
   "name": "@zcode/arkgallery-plugin",
   "version": "0.1.0",
   "private": true,
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "bin": { "arkgallery-mcp": "./dist/mcp/server.js" },
   "type": "module",
   "main": "./dist/mcp/server.js",
